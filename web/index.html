@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="VIBE Unisex Family Saloon — Look Good. Feel Vibe. Premium Hair, Skin & Style services for Men, Women & Kids.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="VIBE Unisex Family Saloon">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>VIBE — Unisex Family Saloon</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #0A0808;
+      overflow: hidden;
+    }
+    #vibe-splash {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 50% 42%, #24130D 0%, #0A0808 65%);
+      z-index: 9999;
+      transition: opacity 0.35s ease;
+    }
+    #vibe-splash img {
+      height: 86px;
+      width: auto;
+      object-fit: contain;
+    }
+    #vibe-splash .vibe-title {
+      margin-top: 18px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 38px;
+      font-weight: 700;
+      color: #FFFFFF;
+      letter-spacing: 8px;
+      line-height: 1;
+    }
+    #vibe-splash .vibe-sub {
+      margin-top: 8px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      color: #E53030;
+      letter-spacing: 3.6px;
+    }
+  </style>
+</head>
+<body>
+  <div id="vibe-splash">
+    <img src="vibe_logo.png" alt="VIBE Logo" />
+    <div class="vibe-title">VIBE</div>
+    <div class="vibe-sub">UNISEX FAMILY SALOON</div>
+  </div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var splash = document.getElementById('vibe-splash');
+      if (splash) {
+        splash.style.opacity = '0';
+        setTimeout(function () { splash.remove(); }, 360);
+      }
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
